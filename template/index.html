@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BibleQuest - Une Expérience Spirituelle Immersive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#7E57C2', secondary: '#4A4A4A' }, borderRadius: { 'none': '0px', 'sm': '4px', DEFAULT: '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', '2xl': '24px', '3xl': '32px', 'full': '9999px', 'button': '8px' } } } }</script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #FFFFFF;
+        }
+
+        .hero-section {
+            background-image: url('https://readdy.ai/api/search-image?query=futuristic%20digital%20bible%20app%20interface%20with%20dark%20theme%2C%20minimalist%20design%2C%20wireframe%20elements%2C%20glowing%20edges%2C%20floating%20interface%20elements%2C%20abstract%20digital%20particles%2C%20deep%20space%20background%2C%20high%20contrast%2C%20sleek%20modern%20UI&width=1920&height=1080&seq=hero1&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .feature-card {
+            transition: all 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background-color: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .testimonial-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+        }
+
+        .team-card {
+            transition: all 0.3s ease;
+        }
+
+        .team-card:hover .team-bio {
+            opacity: 1;
+        }
+
+        .team-bio {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(-20px);
+            }
+
+            60% {
+                transform: translateY(-10px);
+            }
+        }
+
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 4px;
+            background: #333;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            background: #7E57C2;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .custom-checkbox {
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .custom-checkbox input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .checkmark {
+            position: relative;
+            height: 20px;
+            width: 20px;
+            background-color: #333;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .custom-checkbox:hover .checkmark {
+            background-color: #444;
+        }
+
+        .custom-checkbox input:checked~.checkmark {
+            background-color: #7E57C2;
+        }
+
+        .checkmark:after {
+            content: "";
+            position: absolute;
+            display: none;
+        }
+
+        .custom-checkbox input:checked~.checkmark:after {
+            display: block;
+        }
+
+        .custom-checkbox .checkmark:after {
+            left: 7px;
+            top: 3px;
+            width: 6px;
+            height: 12px;
+            border: solid white;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #333;
+            transition: .4s;
+            border-radius: 24px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked+.slider {
+            background-color: #7E57C2;
+        }
+
+        input:checked+.slider:before {
+            transform: translateX(26px);
+        }
+
+        .parallax {
+            transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="fixed top-0 left-0 right-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-16">
+                    <div class="flex items-center">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/63dc05dd7ba94f38ff7a340a12204ea8.png"
+                            alt="BibleQuest Logo" class="h-8 w-auto">
+                    </div>
+                    <nav class="hidden md:flex items-center gap-12">
+                        <a href="#fonctionnalites"
+                            class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Fonctionnalités</a>
+                        <a href="#jeux"
+                            class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Jeux</a>
+                        <a href="#temoignages"
+                            class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Témoignages</a>
+                        <a href="#equipe"
+                            class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Équipe</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center text-white">
+                        <i class="ri-menu-line ri-lg"></i>
+                    </button>
+                    <a href="https://www.paypal.com/donate/?hosted_button_id=LGS8ABDWTNUJL" data-readdy="true"
+                        class="hidden md:flex items-center justify-center h-10 border border-white/20 text-white px-6 text-sm font-medium !rounded-button hover:bg-white/10 transition-all whitespace-nowrap">
+                        <i class="ri-heart-line mr-2"></i>
+                        Faire un don
+                    </a>
+                    <a href="#telecharger"
+                        class="hidden md:flex items-center justify-center h-10 bg-primary text-white px-6 text-sm font-medium !rounded-button hover:bg-opacity-90 transition-all whitespace-nowrap">Télécharger</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="mobile-menu hidden fixed inset-0 bg-black bg-opacity-95 z-40 flex flex-col items-center justify-center">
+        <button class="absolute top-6 right-6 text-white w-10 h-10 flex items-center justify-center">
+            <i class="ri-close-line ri-lg"></i>
+        </button>
+        <nav class="flex flex-col space-y-8 text-center">
+            <a href="#fonctionnalites"
+                class="text-xl text-gray-300 hover:text-white transition-colors">Fonctionnalités</a>
+            <a href="#jeux" class="text-xl text-gray-300 hover:text-white transition-colors">Jeux</a>
+            <a href="#temoignages" class="text-xl text-gray-300 hover:text-white transition-colors">Témoignages</a>
+            <a href="#equipe" class="text-xl text-gray-300 hover:text-white transition-colors">Équipe</a>
+            <a href="#"
+                class="text-xl text-gray-300 hover:text-white transition-colors flex items-center justify-center gap-2">
+                <i class="ri-heart-line"></i>Faire un don
+            </a>
+            <a href="#telecharger"
+                class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-opacity-90 transition-all mt-4 whitespace-nowrap">Télécharger</a>
+        </nav>
+    </div>
+    </div>
+    <section class="hero-section min-h-[calc(100vh-8rem)] flex items-center relative mt-20 mb-16"
+        style="background-image: url('https://readdy.ai/api/search-image?query=beautiful%20young%20woman%20relaxing%20on%20a%20dark%20leather%20sofa%20in%20a%20dimly%20lit%20room%2C%20wearing%20headphones%2C%20using%20smartphone%2C%20ambient%20lighting%20creating%20a%20cozy%20atmosphere%2C%20moody%20cinematic%20lighting%2C%20high%20end%20photography%2C%20soft%20shadows%2C%20minimalist%20interior%2C%20dark%20color%20palette%2C%20professional%20photography&width=1920&height=1080&seq=hero_new&orientation=landscape')">
+        <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+        <div class="container mx-auto px-6 py-12 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Méditer, Partager, Jouer, Apprendre et
+                    Grandir.</h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-10">Une expérience spirituelle immersive qui combine
+                    réseau social, messagerie sécurisée, étude biblique et jeux interactifs.</p>
+                <div class="relative w-full max-w-4xl mx-auto mb-16 flex justify-center items-center">
+                    <div
+                        class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-gradient-to-b from-transparent via-black/20 to-black/40 blur-xl -z-10">
+                    </div>
+                    <div class="flex justify-center items-center gap-4 md:gap-8">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/e3537a8cb8a73d547cf721da1b21ef07.jfif"
+                            alt="Social Feed"
+                            class="w-48 md:w-56 h-auto !rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.3)] transform -rotate-6 hover:rotate-0 transition-transform duration-300">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/c178ebe195cd8006d7114e960fde82ac.png"
+                            alt="Bible Reading"
+                            class="w-48 md:w-56 h-auto !rounded-3xl shadow-[0_20px_50px_rgba(126,87,194,0.3)] z-10 hover:-translate-y-4 transition-transform duration-300">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/6645c915e300e49a9c09f52f9d833bab.png"
+                            alt="Bible Games"
+                            class="w-48 md:w-56 h-auto !rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.3)] transform rotate-6 hover:rotate-0 transition-transform duration-300">
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#telecharger"
+                        class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-opacity-90 transition-all whitespace-nowrap flex items-center justify-center">
+                        <i class="ri-download-line mr-2"></i>
+                        Télécharger
+                    </a>
+                    <a href="#fonctionnalites"
+                        class="bg-transparent border border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:bg-opacity-10 transition-all whitespace-nowrap flex items-center justify-center">
+                        <i class="ri-information-line mr-2"></i>
+                        En savoir plus
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="fonctionnalites" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Fonctionnalités principales</h2>
+            <div class="relative flex flex-col items-center">
+                <div class="feature-hexagon-grid relative w-full max-w-6xl mx-auto">
+                    <div
+                        class="feature-card-large bg-black/30 backdrop-blur-lg p-12 !rounded-2xl mb-12 transform hover:-translate-y-2 transition-all duration-500 overflow-hidden">
+                        <div class="flex flex-col lg:flex-row items-center gap-12">
+                            <div class="lg:w-1/2 relative z-10">
+                                <div
+                                    class="w-20 h-20 flex items-center justify-center bg-primary/20 !rounded-2xl rotate-45 transform hover:rotate-0 transition-all duration-500 mb-8">
+                                    <i class="ri-global-line ri-3x text-primary -rotate-45"></i>
+                                </div>
+                                <h3
+                                    class="text-3xl font-bold mb-6 bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+                                    Réseau Social Spirituel</h3>
+                                <p class="text-gray-300 mb-8 text-lg leading-relaxed">Connectez-vous avec une communauté
+                                    mondiale de croyants. Partagez vos réflexions, vos prières et votre parcours
+                                    spirituel dans un espace bienveillant.</p>
+                                <div class="flex flex-wrap gap-4">
+                                    <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full flex items-center">
+                                        <i class="ri-heart-line mr-2"></i>
+                                        Interactions significatives
+                                    </span>
+                                    <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full flex items-center">
+                                        <i class="ri-group-line mr-2"></i>
+                                        Groupes thématiques
+                                    </span>
+                                    <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full flex items-center">
+                                        <i class="ri-message-3-line mr-2"></i>
+                                        Partage de méditations
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="lg:w-1/2 relative flex items-center justify-center">
+                                <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/4ea85a98ce23be4ae146fd1f965ed3b9.png"
+                                    alt="Interface Réseau Social"
+                                    class="w-full h-auto max-h-[400px] object-contain !rounded-2xl transform hover:scale-105 transition-all duration-500 shadow-[0_20px_50px_rgba(126,87,194,0.2)]">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div class="feature-card-floating group relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent !rounded-2xl">
+                            </div>
+                            <div
+                                class="relative bg-black/30 backdrop-blur-lg p-8 !rounded-2xl h-full transform hover:-translate-y-2 transition-all duration-500 overflow-hidden">
+                                <div
+                                    class="w-16 h-16 flex items-center justify-center bg-primary/20 !rounded-xl rotate-45 transform group-hover:rotate-0 transition-all duration-500 mb-6">
+                                    <i class="ri-lock-line ri-2x text-primary -rotate-45"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-4">Messagerie Sécurisée</h3>
+                                <p class="text-gray-300 mb-6">Communication privée et sécurisée pour vos échanges
+                                    spirituels et groupes d'étude.</p>
+                                <ul class="space-y-4">
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-shield-check-line text-primary"></i>
+                                        </span>
+                                        Chiffrement de bout en bout
+                                    </li>
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-group-line text-primary"></i>
+                                        </span>
+                                        Groupes de prière
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="feature-card-floating group relative mt-8 md:mt-12">
+                            <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent !rounded-2xl">
+                            </div>
+                            <div
+                                class="relative bg-black/30 backdrop-blur-lg p-8 !rounded-2xl h-full transform hover:-translate-y-2 transition-all duration-500 overflow-hidden">
+                                <div
+                                    class="w-16 h-16 flex items-center justify-center bg-primary/20 !rounded-xl rotate-45 transform group-hover:rotate-0 transition-all duration-500 mb-6">
+                                    <i class="ri-book-open-line ri-2x text-primary -rotate-45"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-4">Bible Interactive</h3>
+                                <p class="text-gray-300 mb-6">Explorez les Écritures avec des outils modernes d'étude et
+                                    de personnalisation.</p>
+                                <ul class="space-y-4">
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-translate-2-line text-primary"></i>
+                                        </span>
+                                        8 versions en 4 langues
+                                    </li>
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-edit-line text-primary"></i>
+                                        </span>
+                                        Notes et surlignage
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="feature-card-floating group relative mt-8 md:mt-24">
+                            <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent !rounded-2xl">
+                            </div>
+                            <div
+                                class="relative bg-black/30 backdrop-blur-lg p-8 !rounded-2xl h-full transform hover:-translate-y-2 transition-all duration-500 overflow-hidden">
+                                <div
+                                    class="w-16 h-16 flex items-center justify-center bg-primary/20 !rounded-xl rotate-45 transform group-hover:rotate-0 transition-all duration-500 mb-6">
+                                    <i class="ri-gamepad-line ri-2x text-primary -rotate-45"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-4">Jeux Bibliques</h3>
+                                <p class="text-gray-300 mb-6">Apprenez en vous amusant avec des quiz interactifs et des
+                                    défis stimulants.</p>
+                                <ul class="space-y-4">
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-question-line text-primary"></i>
+                                        </span>
+                                        Quiz thématiques
+                                    </li>
+                                    <li class="flex items-center text-gray-300">
+                                        <span
+                                            class="w-8 h-8 flex items-center justify-center bg-primary/10 !rounded-lg mr-3">
+                                            <i class="ri-sword-line text-primary"></i>
+                                        </span>
+                                        Mode duel
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+                    <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/5 !rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/10 !rounded-full blur-3xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="jeux" class="relative bg-black overflow-hidden">
+        <div class="container mx-auto">
+            <div class="flex flex-col lg:flex-row min-h-screen">
+                <div class="lg:w-1/2 lg:sticky lg:top-0 h-screen flex items-center p-6">
+                    <div
+                        class="relative w-full h-[600px] !rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(126,87,194,0.25)]">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/aa03a62dc387c3753e025273ddd1ba60.png"
+                            alt="Interface de jeu BibleQuest" class="w-full h-full object-cover !rounded-2xl">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent">
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 flex flex-col justify-center p-6 space-y-16">
+                    <div class="game-feature" data-scroll>
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/20 !rounded-xl mb-6">
+                            <i class="ri-gamepad-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">Quiz Bibliques Interactifs</h3>
+                        <p class="text-gray-300 text-lg mb-6">Testez vos connaissances avec des milliers de questions
+                            sur l'Ancien et le Nouveau Testament. Gagnez des points et débloquez des récompenses
+                            exclusives.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full text-sm">+5000
+                                Questions</span>
+                            <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full text-sm">Mise à jour
+                                hebdomadaire</span>
+                        </div>
+                    </div>
+                    <div class="game-feature" data-scroll>
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/20 !rounded-xl mb-6">
+                            <i class="ri-sword-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">Mode Duel</h3>
+                        <p class="text-gray-300 text-lg mb-6">Affrontez d'autres croyants dans des duels en temps réel.
+                            Montrez votre maîtrise des Écritures et grimpez dans le classement mondial.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full text-sm">Matchmaking
+                                intelligent</span>
+                            <span class="px-4 py-2 bg-primary/10 text-primary !rounded-full text-sm">Classements
+                                mensuels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="creators" class="py-20 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-[url('https://readdy.ai/api/search-image?query=abstract%20geometric%20pattern%20with%20crosses%20and%20religious%20symbols%2C%20minimalist%20design%2C%20subtle%20purple%20gradient%2C%20dark%20background%2C%20modern%20sacred%20geometry&width=1920&height=1080&seq=creators_bg&orientation=landscape')] bg-cover bg-center opacity-10">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <h2 class="text-4xl font-bold mb-16 text-center">Les Créateurs de BibleQuest</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div
+                    class="bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 transform hover:-translate-y-2 transition-all duration-500">
+                    <div class="flex items-center justify-center mb-8">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20church%20organization%20logo%20with%20cross%20symbol%20and%20act%20for%20christ%20text%2C%20minimalist%20design%2C%20purple%20and%20white%2C%20professional%20branding&width=200&height=200&seq=weact_logo&orientation=squarish"
+                            alt="WeAct4Christ Logo" class="w-32 h-32 object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-4">WeAct4Christ</h3>
+                    <p class="text-gray-300 text-center mb-6">Une organisation dédiée à la diffusion de l'Évangile à
+                        travers les technologies modernes, rendant la Parole de Dieu accessible à tous.</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-global-line ri-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-facebook-fill ri-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-instagram-fill ri-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div
+                    class="bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 transform hover:-translate-y-2 transition-all duration-500">
+                    <div class="flex items-center justify-center mb-8">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/62b5848c09ad9fcc44805603bad7c93b.png"
+                            alt="I20 Logo" class="w-32 h-32 object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-4">I20</h3>
+                    <p class="text-gray-300 text-center mb-6">Une entreprise technologique innovante spécialisée dans le
+                        développement d'applications qui enrichissent l'expérience spirituelle des utilisateurs.</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-global-line ri-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-linkedin-fill ri-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="ri-twitter-fill ri-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-span-1 md:col-span-2 text-center mt-8">
+                    <p class="text-xl text-gray-300 max-w-3xl mx-auto">Une collaboration unique entre WeAct4Christ et
+                        I20 pour créer une expérience biblique innovante et engageante, combinant expertise spirituelle
+                        et excellence technologique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="temoignages" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Ce que disent nos utilisateurs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-6 !rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 !rounded-full bg-gray-700 overflow-hidden mr-4">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20middle-aged%20woman%20with%20short%20hair%2C%20black%20and%20white%20portrait%2C%20minimalist%20style%2C%20neutral%20expression%2C%20high%20contrast&width=200&height=200&seq=user1&orientation=squarish"
+                                alt="Sophie Moreau" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sophie Moreau</h4>
+                            <p class="text-gray-400 text-sm">Utilisatrice depuis 8 mois</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300">"BibleQuest a transformé ma façon d'étudier la Bible. Les jeux rendent
+                        l'apprentissage amusant, et j'adore pouvoir partager mes réflexions avec la communauté."</p>
+                </div>
+                <div class="testimonial-card p-6 !rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 !rounded-full bg-gray-700 overflow-hidden mr-4">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20young%20man%20with%20glasses%2C%20black%20and%20white%20portrait%2C%20minimalist%20style%2C%20neutral%20expression%2C%20high%20contrast&width=200&height=200&seq=user2&orientation=squarish"
+                                alt="Thomas Dubois" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Thomas Dubois</h4>
+                            <p class="text-gray-400 text-sm">Utilisateur depuis 1 an</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-half-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300">"Le mode hors-ligne est parfait pour mes trajets quotidiens. J'apprécie
+                        particulièrement les quiz qui m'aident à approfondir ma connaissance des Écritures."</p>
+                </div>
+                <div class="testimonial-card p-6 !rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 !rounded-full bg-gray-700 overflow-hidden mr-4">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20middle-aged%20black%20woman%20with%20natural%20hair%2C%20black%20and%20white%20portrait%2C%20minimalist%20style%2C%20neutral%20expression%2C%20high%20contrast&width=200&height=200&seq=user3&orientation=squarish"
+                                alt="Marie Lefèvre" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Marie Lefèvre</h4>
+                            <p class="text-gray-400 text-sm">Utilisatrice depuis 6 mois</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300">"Notre groupe d'étude biblique utilise la messagerie sécurisée pour nos
+                        discussions. L'interface sombre est reposante et l'expérience utilisateur est exceptionnelle."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="equipe" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">Notre Équipe</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="team-card relative overflow-hidden !rounded-lg">
+                    <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/52f9b215ac0c64a1e63e79be195b8c3b.jfif"
+                        alt="Boris TSHIMPI" class="w-full !rounded-lg">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h4 class="text-xl font-semibold">Boris TSHIMPI</h4>
+                        <p class="text-gray-300">Fondateur WeAct4Christ</p>
+                    </div>
+                    <div class="team-bio absolute inset-0 bg-black bg-opacity-80 p-6 flex flex-col justify-center">
+                        <h4 class="text-xl font-semibold mb-2">Boris TSHIMPI</h4>
+                        <p class="text-primary font-medium mb-4">CEO & Fondateur</p>
+                        <p class="text-gray-400 mb-4">Visionnaire et leader spirituel, Boris a fondé WeAct4Christ avec
+                            la mission de rendre la Parole de Dieu accessible à travers la technologie moderne.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-linkedin-fill ri-lg"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-twitter-fill ri-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card relative overflow-hidden !rounded-lg">
+                    <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/068a8b737de1555bdf5af7708f4bc1ea.jfif"
+                        alt="Cassi KALALA TSHIMPI" class="w-full !rounded-lg">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h4 class="text-xl font-semibold">Cassi KALALA TSHIMPI</h4>
+                        <p class="text-gray-300">Co-fondateur WeAct4Christ</p>
+                    </div>
+                    <div class="team-bio absolute inset-0 bg-black bg-opacity-80 p-6 flex flex-col justify-center">
+                        <h4 class="text-xl font-semibold mb-2">Cassi KALALA TSHIMPI</h4>
+                        <p class="text-gray-300 mb-4">Co-fondateur WeAct4Christ</p>
+                        <p class="text-gray-400 mb-4">Passionnée par l'impact social et l'éducation spirituelle, Cassi
+                            contribue à façonner la vision et la stratégie de WeAct4Christ.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-linkedin-fill ri-lg"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-instagram-fill ri-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card relative overflow-hidden !rounded-lg">
+                    <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/6135bf27f2688dc3dc1152a91805458f.jfif"
+                        alt="Tegra TABUKULU" class="w-full !rounded-lg">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h4 class="text-xl font-semibold">Tegra TABUKULU</h4>
+                        <p class="text-gray-300">Fondateur I20</p>
+                    </div>
+                    <div class="team-bio absolute inset-0 bg-black bg-opacity-80 p-6 flex flex-col justify-center">
+                        <h4 class="text-xl font-semibold mb-2">Tegra TABUKULU</h4>
+                        <p class="text-gray-300 mb-4">Fondateur I20</p>
+                        <p class="text-gray-400 mb-4">Expert en technologie et innovation, Tegra dirige I20 avec la
+                            vision de créer des solutions numériques innovante qui transforment l'expérience.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-linkedin-fill ri-lg"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <i class="ri-github-fill ri-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="telecharger" class="py-20 bg-gradient-to-b from-gray-900 to-black relative overflow-hidden">
+        <div class="absolute inset-0"
+            style="background-image: url('https://readdy.ai/api/search-image?query=abstract%20digital%20particles%20flowing%20on%20dark%20background%2C%20minimalist%20design%2C%20purple%20and%20blue%20glowing%20elements%2C%20futuristic%20tech%20background%2C%20high%20contrast%2C%20sleek%20modern%20design&width=1920&height=1080&seq=cta1&orientation=landscape'); background-size: cover; background-position: center; opacity: 0.2;">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Prêt à transformer votre expérience biblique?</h2>
+                <p class="text-xl text-gray-300 mb-10">Téléchargez BibleQuest dès aujourd'hui et rejoignez notre
+                    communauté de plus de 50 000 croyants.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="https://#" data-readdy="true" id="appStoreButton"
+                        class="bg-white text-gray-900 px-8 py-4 !rounded-button hover:bg-opacity-90 transition-all flex items-center justify-center whitespace-nowrap">
+                        <i class="ri-apple-fill ri-lg mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-xs">Télécharger sur</div>
+                            <div class="font-semibold">App Store</div>
+                        </div>
+                    </a>
+                    <a href="#"
+                        class="bg-white text-gray-900 px-8 py-4 !rounded-button hover:bg-opacity-90 transition-all flex items-center justify-center whitespace-nowrap">
+                        <i class="ri-google-play-fill ri-lg mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-xs">Télécharger sur</div>
+                            <div class="font-semibold">Google Play</div>
+                        </div>
+                    </a>
+                    <a href="https://www.paypal.com/donate/?hosted_button_id=LGS8ABDWTNUJL" data-readdy="true"
+                        class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-opacity-90 transition-all flex items-center justify-center whitespace-nowrap">
+                        <i class="ri-heart-line ri-lg mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-xs">Soutenez-nous</div>
+                            <div class="font-semibold">Faire un don</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-8">
+                    <div class="flex items-center">
+                        <div class="flex -space-x-4">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20young%20woman%2C%20black%20and%20white%20portrait%2C%20minimalist%20style&width=100&height=100&seq=avatar1&orientation=squarish"
+                                alt="Utilisateur" class="w-12 h-12 !rounded-full border-2 border-gray-900">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20middle-aged%20man%2C%20black%20and%20white%20portrait%2C%20minimalist%20style&width=100&height=100&seq=avatar2&orientation=squarish"
+                                alt="Utilisateur" class="w-12 h-12 !rounded-full border-2 border-gray-900">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20headshot%20of%20a%20young%20man%20with%20glasses%2C%20black%20and%20white%20portrait%2C%20minimalist%20style&width=100&height=100&seq=avatar3&orientation=squarish"
+                                alt="Utilisateur" class="w-12 h-12 !rounded-full border-2 border-gray-900">
+                        </div>
+                        <span class="ml-4 text-gray-300">+50K utilisateurs</span>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="flex">
+                            <i class="ri-star-fill text-yellow-400"></i>
+                            <i class="ri-star-fill text-yellow-400"></i>
+                            <i class="ri-star-fill text-yellow-400"></i>
+                            <i class="ri-star-fill text-yellow-400"></i>
+                            <i class="ri-star-half-fill text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-gray-300">4.8/5 (2,345 avis)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black py-16 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <img src="https://static.readdy.ai/image/cd6466ffdcea00535bfc3f99932192da/63dc05dd7ba94f38ff7a340a12204ea8.png"
+                            alt="BibleQuest Logo" class="h-8 w-auto">
+                    </div>
+                    <p class="text-gray-400 mb-6">Une nouvelle façon d'explorer, d'apprendre et de partager votre foi.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-youtube-fill text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#fonctionnalites"
+                                class="text-gray-400 hover:text-white transition-colors">Fonctionnalités</a></li>
+                        <li><a href="#jeux" class="text-gray-400 hover:text-white transition-colors">Jeux</a></li>
+                        <li><a href="#temoignages"
+                                class="text-gray-400 hover:text-white transition-colors">Témoignages</a></li>
+                        <li><a href="#equipe" class="text-gray-400 hover:text-white transition-colors">Notre Équipe</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Centre d'Aide</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contactez-nous</a></li>
+                        <li><a href="./politique-de-confidentialite/"
+                                class="text-gray-400 hover:text-white transition-colors">Politique de
+                                Confidentialité</a></li>
+                        <li><a href="./conditions-generales/" data-readdy="true"
+                                class="text-gray-400 hover:text-white transition-colors">Conditions
+                                d'Utilisation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Abonnez-vous pour recevoir des mises à jour et des versets inspirants.
+                    </p>
+                    <form class="mb-4">
+                        <div class="flex">
+                            <input type="email" placeholder="Votre email"
+                                class="bg-gray-800 text-white px-4 py-3 !rounded-l-button w-full border-none focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button type="submit"
+                                class="bg-primary text-white px-4 py-3 !rounded-r-button hover:bg-opacity-90 transition-all whitespace-nowrap">S'abonner</button>
+                        </div>
+                    </form>
+                    <div class="flex items-center">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                        <span class="text-gray-400 text-sm ml-2">J'accepte de recevoir des emails promotionnels</span>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">© 2025 BibleQuest. Tous droits réservés.</p>
+                <div class="flex space-x-6">
+                    <div class="flex items-center text-gray-500">
+                        <i class="ri-visa-line ri-lg mr-2"></i>
+                        <i class="ri-mastercard-line ri-lg mr-2"></i>
+                        <i class="ri-paypal-line ri-lg"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script id="mobileMenuScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuButton = document.querySelector('.md\\:hidden');
+            const closeButton = document.querySelector('.mobile-menu button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
+            menuButton.addEventListener('click', function () {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+            closeButton.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                });
+            });
+        });
+    </script>
+    <script id="parallaxScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const parallaxElements = document.querySelectorAll('.parallax');
+            window.addEventListener('scroll', function () {
+                let scrollPosition = window.pageYOffset;
+                parallaxElements.forEach(element => {
+                    const speed = 0.05;
+                    const yPos = -(scrollPosition * speed);
+                    element.style.transform = `translateY(${yPos}px)`;
+                });
+            });
+        });
+    </script>
+    <script id="gameScrollScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const gameFeatures = document.querySelectorAll('.game-feature');
+            const observerOptions = {
+                root: null,
+                threshold: 0.1,
+                rootMargin: '0px'
+            };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            gameFeatures.forEach(feature => {
+                feature.style.opacity = '0';
+                feature.style.transform = 'translateY(50px)';
+                feature.style.transition = 'all 0.6s ease-out';
+                observer.observe(feature);
+            });
+        });
+    </script>
+    <script id="smoothScrollScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const downloadButtons = document.querySelectorAll('#telecharger a:not([data-readdy])');
+            const countdownDate = new Date('2025-07-30').getTime();
+            downloadButtons.forEach(button => {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const modal = document.createElement('div');
+                    modal.className = 'fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50 opacity-0 transition-opacity duration-300';
+                    const now = new Date().getTime();
+                    const distance = countdownDate - now;
+                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    modal.innerHTML = `
+<div class="bg-gray-900 max-w-lg w-full mx-4 !rounded-2xl p-8 transform scale-95 transition-transform duration-300">
+<div class="flex justify-between items-start mb-6">
+<h3 class="text-2xl font-bold">L'application arrive bientôt!</h3>
+<button class="text-gray-400 hover:text-white close-modal">
+<i class="ri-close-line ri-lg"></i>
+</button>
+</div>
+<div class="text-center mb-8">
+<div class="flex justify-center items-center gap-4 mb-6">
+<div class="bg-black/50 px-6 py-4 !rounded-xl">
+<span class="block text-3xl font-bold text-primary">${days}</span>
+<span class="text-sm text-gray-400">jours</span>
+</div>
+<div class="text-2xl font-bold text-primary">:</div>
+<div class="bg-black/50 px-6 py-4 !rounded-xl">
+<span class="block text-3xl font-bold text-primary">00</span>
+<span class="text-sm text-gray-400">heures</span>
+</div>
+<div class="text-2xl font-bold text-primary">:</div>
+<div class="bg-black/50 px-6 py-4 !rounded-xl">
+<span class="block text-3xl font-bold text-primary">00</span>
+<span class="text-sm text-gray-400">minutes</span>
+</div>
+</div>
+<p class="text-gray-300 mb-6">Soyez parmi les premiers à découvrir BibleQuest! Inscrivez-vous pour recevoir des mises à jour exclusives et un accès anticipé.</p>
+</div>
+<form class="space-y-4">
+<div class="flex gap-2">
+<input type="email" placeholder="Votre email" class="flex-1 bg-black/50 text-white px-4 py-3 !rounded-button border-none focus:outline-none focus:ring-2 focus:ring-primary text-sm">
+<button type="submit" class="bg-primary text-white px-6 py-3 !rounded-button hover:bg-opacity-90 transition-all whitespace-nowrap text-sm">
+S'inscrire
+</button>
+</div>
+<div class="flex items-center gap-2">
+<label class="custom-checkbox">
+<input type="checkbox">
+<span class="checkmark"></span>
+</label>
+<span class="text-gray-400 text-sm">J'accepte de recevoir des emails concernant BibleQuest</span>
+</div>
+</form>
+</div>
+`;
+                    document.body.appendChild(modal);
+                    requestAnimationFrame(() => {
+                        modal.style.opacity = '1';
+                        modal.querySelector('.bg-gray-900').style.transform = 'scale(1)';
+                    });
+                    modal.querySelector('.close-modal').addEventListener('click', () => {
+                        modal.style.opacity = '0';
+                        modal.querySelector('.bg-gray-900').style.transform = 'scale(0.95)';
+                        setTimeout(() => modal.remove(), 300);
+                    });
+                    modal.addEventListener('click', (e) => {
+                        if (e.target === modal) {
+                            modal.style.opacity = '0';
+                            modal.querySelector('.bg-gray-900').style.transform = 'scale(0.95)';
+                            setTimeout(() => modal.remove(), 300);
+                        }
+                    });
+                    const form = modal.querySelector('form');
+                    form.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        const email = form.querySelector('input[type="email"]').value;
+                        const checkbox = form.querySelector('input[type="checkbox"]').checked;
+                        if (!email) {
+                            alert('Veuillez entrer votre email');
+                            return;
+                        }
+                        form.innerHTML = `
+<div class="text-center py-4">
+<i class="ri-check-line ri-3x text-primary mb-4"></i>
+<p class="text-white font-medium">Merci de votre inscription!</p>
+<p class="text-gray-400 text-sm mt-2">Nous vous tiendrons informé des dernières actualités.</p>
+</div>
+`;
+                    });
+                });
+            });
+            const links = document.querySelectorAll('a[href^="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

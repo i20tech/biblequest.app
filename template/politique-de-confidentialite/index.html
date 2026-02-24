@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - BibleQuest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#7E57C2', secondary: '#4A4A4A' }, borderRadius: { 'none': '0px', 'sm': '4px', DEFAULT: '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', '2xl': '24px', '3xl': '32px', 'full': '9999px', 'button': '8px' } } } }</script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #FFFFFF;
+            scroll-behavior: smooth;
+        }
+
+        .table-of-contents {
+            position: sticky;
+            top: 100px;
+        }
+
+        .toc-link.active {
+            color: #7E57C2;
+            border-left-color: #7E57C2;
+        }
+
+        .content-section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="fixed top-0 left-0 right-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-6">
+            <nav class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-8">
+                    <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b"
+                        data-readdy="true" class="font-['Pacifico'] text-2xl text-white">BibleQuest</a>
+                    <div class="hidden md:flex items-center gap-8">
+                        <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#fonctionnalites"
+                            data-readdy="true"
+                            class="text-gray-300 hover:text-white transition-colors">Fonctionnalités</a>
+                        <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#jeux"
+                            data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Jeux</a>
+                        <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#temoignages"
+                            data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Témoignages</a>
+                        <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#equipe"
+                            data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Notre Équipe</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center text-white">
+                        <i class="ri-menu-line ri-lg"></i>
+                    </button>
+                    <a href="#"
+                        class="hidden md:flex items-center justify-center h-10 border border-white/20 text-white px-6 text-sm font-medium !rounded-button hover:bg-white/10 transition-all whitespace-nowrap">
+                        <i class="ri-heart-line mr-2"></i>
+                        Faire un don
+                    </a>
+                    <a href="#"
+                        class="hidden md:flex items-center justify-center h-10 bg-primary text-white px-6 text-sm font-medium !rounded-button hover:bg-opacity-90 transition-all whitespace-nowrap">Télécharger</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="mobile-menu hidden fixed inset-0 bg-black bg-opacity-95 z-40 flex flex-col items-center justify-center">
+        <button class="absolute top-6 right-6 text-white w-10 h-10 flex items-center justify-center">
+            <i class="ri-close-line ri-lg"></i>
+        </button>
+        <nav class="flex flex-col space-y-8 text-center">
+            <a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b"
+                data-readdy="true"
+                class="text-xl text-gray-300 hover:text-white transition-colors flex items-center justify-center gap-2">
+                <i class="ri-arrow-left-line"></i>Retour à l'accueil
+            </a>
+            <a href="#introduction" class="text-xl text-gray-300 hover:text-white transition-colors">Introduction</a>
+            <a href="#collecte-donnees" class="text-xl text-gray-300 hover:text-white transition-colors">Collecte des
+                Données</a>
+            <a href="#utilisation-donnees" class="text-xl text-gray-300 hover:text-white transition-colors">Utilisation
+                des Données</a>
+            <a href="#partage-donnees" class="text-xl text-gray-300 hover:text-white transition-colors">Partage des
+                Données</a>
+            <a href="#droits-utilisateurs" class="text-xl text-gray-300 hover:text-white transition-colors">Droits des
+                Utilisateurs</a>
+            <a href="#cookies" class="text-xl text-gray-300 hover:text-white transition-colors">Cookies</a>
+        </nav>
+    </div>
+    <main class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/4 hidden md:block">
+                    <div class="table-of-contents bg-black/30 backdrop-blur-lg p-6 !rounded-xl border border-white/10">
+                        <h3 class="text-lg font-semibold mb-4">Table des matières</h3>
+                        <ul class="space-y-3">
+                            <li>
+                                <a href="#introduction"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Introduction</a>
+                            </li>
+                            <li>
+                                <a href="#collecte-donnees"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Collecte
+                                    des Données</a>
+                            </li>
+                            <li>
+                                <a href="#utilisation-donnees"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Utilisation
+                                    des Données</a>
+                            </li>
+                            <li>
+                                <a href="#partage-donnees"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Partage
+                                    des Données</a>
+                            </li>
+                            <li>
+                                <a href="#droits-utilisateurs"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Droits
+                                    des Utilisateurs</a>
+                            </li>
+                            <li>
+                                <a href="#cookies"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Cookies</a>
+                            </li>
+                            <li>
+                                <a href="#securite-donnees"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Sécurité
+                                    des Données</a>
+                            </li>
+                            <li>
+                                <a href="#modifications-politique"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Modifications
+                                    de la Politique</a>
+                            </li>
+                            <li>
+                                <a href="#contact"
+                                    class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:w-3/4">
+                    <div class="bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h1 class="text-4xl font-bold mb-6">Politique de Confidentialité</h1>
+                        <p class="text-gray-300">Dernière mise à jour : 29 juin 2025</p>
+                    </div>
+                    <div id="introduction"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">1. Introduction</h2>
+                        <p class="text-gray-300 mb-4">Bienvenue dans la Politique de Confidentialité de BibleQuest
+                            (ci-après "l'Application"), une application mobile développée par WeAct4Christ en
+                            collaboration avec I20 (ci-après "nous", "notre" ou "nos"). Cette politique décrit comment
+                            nous collectons, utilisons, partageons et protégeons vos informations personnelles lorsque
+                            vous utilisez notre Application.</p>
+                        <p class="text-gray-300 mb-4">Nous accordons une grande importance à la protection de votre vie
+                            privée et nous nous engageons à respecter toutes les lois et réglementations applicables en
+                            matière de protection des données, notamment le Règlement Général sur la Protection des
+                            Données (RGPD) de l'Union Européenne.</p>
+                        <p class="text-gray-300">En utilisant l'Application, vous consentez à la collecte et à
+                            l'utilisation de vos informations conformément à cette Politique de Confidentialité. Si vous
+                            n'acceptez pas les termes de cette politique, veuillez ne pas utiliser l'Application.</p>
+                    </div>
+                    <div id="collecte-donnees"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">2. Collecte des Données</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">2.1 Informations que vous nous fournissez</h3>
+                            <p class="text-gray-300 mb-4">Nous collectons les informations que vous nous fournissez
+                                directement lorsque vous utilisez l'Application, notamment :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Informations de compte : lorsque vous créez un compte, nous collectons votre nom,
+                                    adresse e-mail, mot de passe, et éventuellement votre photo de profil.</li>
+                                <li>Contenu utilisateur : tout contenu que vous publiez sur l'Application, y compris les
+                                    messages, commentaires, notes d'étude biblique et autres contributions.</li>
+                                <li>Communications : lorsque vous nous contactez, nous conservons un enregistrement de
+                                    cette communication.</li>
+                                <li>Informations de paiement : si vous effectuez un achat ou un don via l'Application,
+                                    nous collectons les informations de paiement nécessaires, bien que les détails
+                                    complets de votre carte de crédit ne soient pas stockés sur nos serveurs.</li>
+                                <li>Préférences : vos préférences et paramètres dans l'Application, comme les
+                                    notifications et les options de confidentialité.</li>
+                            </ul>
+                        </div>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">2.2 Informations collectées automatiquement</h3>
+                            <p class="text-gray-300 mb-4">Lorsque vous utilisez l'Application, certaines informations
+                                sont collectées automatiquement, notamment :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Informations sur l'appareil : type d'appareil, système d'exploitation, identifiants
+                                    uniques de l'appareil, adresse IP, langue préférée et fuseau horaire.</li>
+                                <li>Informations d'utilisation : comment vous utilisez l'Application, les
+                                    fonctionnalités que vous consultez, le temps passé sur l'Application, et d'autres
+                                    statistiques d'utilisation.</li>
+                                <li>Informations de localisation : avec votre consentement, nous pouvons collecter des
+                                    informations précises sur votre localisation pour certaines fonctionnalités, comme
+                                    trouver des groupes d'étude biblique à proximité.</li>
+                                <li>Cookies et technologies similaires : nous utilisons des cookies et des technologies
+                                    similaires pour collecter des informations sur votre activité, votre navigateur et
+                                    votre appareil.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">2.3 Informations provenant de tiers</h3>
+                            <p class="text-gray-300 mb-4">Nous pouvons recevoir des informations vous concernant de
+                                tiers, notamment :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2">
+                                <li>Réseaux sociaux : si vous choisissez de vous connecter à l'Application via un réseau
+                                    social, nous pouvons recevoir des informations de ce réseau social conformément à
+                                    ses politiques de confidentialité.</li>
+                                <li>Partenaires : nous pouvons recevoir des informations de nos partenaires commerciaux,
+                                    comme des informations de paiement des processeurs de paiement.</li>
+                                <li>Sources publiques : nous pouvons collecter des informations à partir de sources
+                                    publiquement disponibles.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="utilisation-donnees"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">3. Utilisation des Données</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">3.1 Finalités de l'utilisation</h3>
+                            <p class="text-gray-300 mb-4">Nous utilisons les informations que nous collectons pour :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Fournir, maintenir et améliorer l'Application et ses fonctionnalités.</li>
+                                <li>Créer et gérer votre compte, y compris l'authentification et l'autorisation.</li>
+                                <li>Personnaliser votre expérience en vous proposant du contenu et des fonctionnalités
+                                    adaptés à vos intérêts.</li>
+                                <li>Faciliter les interactions sociales au sein de l'Application, comme le partage de
+                                    notes d'étude ou la participation à des groupes de discussion.</li>
+                                <li>Traiter les transactions et gérer les dons.</li>
+                                <li>Communiquer avec vous concernant l'Application, y compris pour vous envoyer des
+                                    notifications, des mises à jour et des informations sur les nouvelles
+                                    fonctionnalités.</li>
+                                <li>Résoudre les problèmes techniques et améliorer la sécurité de l'Application.</li>
+                                <li>Analyser l'utilisation de l'Application pour améliorer nos services et développer de
+                                    nouvelles fonctionnalités.</li>
+                                <li>Détecter, prévenir et résoudre les activités frauduleuses, les abus et les
+                                    violations de nos conditions d'utilisation.</li>
+                                <li>Se conformer aux obligations légales et réglementaires.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">3.2 Base légale du traitement</h3>
+                            <p class="text-gray-300 mb-4">Nous traitons vos données personnelles sur les bases légales
+                                suivantes :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2">
+                                <li>Exécution d'un contrat : le traitement est nécessaire pour l'exécution du contrat
+                                    auquel vous êtes partie (nos Conditions d'Utilisation) ou pour prendre des mesures à
+                                    votre demande avant de conclure un contrat.</li>
+                                <li>Consentement : vous avez donné votre consentement au traitement de vos données
+                                    personnelles pour une ou plusieurs finalités spécifiques.</li>
+                                <li>Intérêts légitimes : le traitement est nécessaire aux fins des intérêts légitimes
+                                    poursuivis par nous ou par un tiers, sauf lorsque ces intérêts sont supplantés par
+                                    vos intérêts ou vos libertés et droits fondamentaux.</li>
+                                <li>Obligation légale : le traitement est nécessaire pour respecter une obligation
+                                    légale à laquelle nous sommes soumis.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="partage-donnees"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">4. Partage des Données</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">4.1 Partage avec d'autres utilisateurs</h3>
+                            <p class="text-gray-300 mb-4">Certaines informations sont partagées avec d'autres
+                                utilisateurs de l'Application :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Informations de profil : votre nom, photo de profil et autres informations que vous
+                                    choisissez de rendre publiques sont visibles par les autres utilisateurs.</li>
+                                <li>Contenu utilisateur : tout contenu que vous publiez publiquement, comme des
+                                    commentaires, des notes d'étude partagées ou des messages dans les groupes, est
+                                    visible par les autres utilisateurs selon les paramètres de confidentialité que vous
+                                    avez définis.</li>
+                                <li>Activité : certaines de vos activités, comme les versets que vous avez marqués ou
+                                    les défis que vous avez complétés, peuvent être visibles par vos amis ou les membres
+                                    de votre groupe, selon vos paramètres de confidentialité.</li>
+                            </ul>
+                        </div>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">4.2 Partage avec des tiers</h3>
+                            <p class="text-gray-300 mb-4">Nous pouvons partager vos informations avec les tiers suivants
+                                :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Prestataires de services : nous partageons des informations avec des prestataires de
+                                    services tiers qui nous aident à exploiter, fournir, améliorer, intégrer,
+                                    personnaliser, soutenir et commercialiser notre Application (comme les fournisseurs
+                                    d'hébergement, les processeurs de paiement, les services d'analyse).</li>
+                                <li>Partenaires : nous pouvons partager des informations avec nos partenaires
+                                    commerciaux, comme des églises ou des organisations chrétiennes, avec votre
+                                    consentement.</li>
+                                <li>Affiliés : nous pouvons partager des informations avec nos sociétés affiliées
+                                    (entités que nous contrôlons, qui nous contrôlent ou qui sont sous contrôle commun
+                                    avec nous).</li>
+                                <li>Conformité légale : nous pouvons divulguer des informations si nous estimons de
+                                    bonne foi que cette divulgation est nécessaire pour se conformer à la loi, prévenir
+                                    ou enquêter sur d'éventuelles violations, protéger la sécurité de nos utilisateurs,
+                                    ou protéger nos droits.</li>
+                                <li>Transferts d'entreprise : en cas de fusion, acquisition, réorganisation, faillite ou
+                                    autre vente de tout ou partie de nos actifs, les informations que nous détenons
+                                    peuvent être transférées dans le cadre de cette transaction.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">4.3 Transferts internationaux</h3>
+                            <p class="text-gray-300 mb-4">Vos informations peuvent être transférées et traitées dans des
+                                pays autres que celui où vous résidez. Ces pays peuvent avoir des lois sur la protection
+                                des données différentes de celles de votre pays.</p>
+                            <p class="text-gray-300">Si nous transférons vos informations personnelles en dehors de
+                                l'Espace Économique Européen ou de la Suisse, nous nous assurerons que ces transferts
+                                sont effectués conformément aux lois applicables en matière de protection des données,
+                                notamment en mettant en place des garanties appropriées, comme les clauses
+                                contractuelles types approuvées par la Commission européenne.</p>
+                        </div>
+                    </div>
+                    <div id="droits-utilisateurs"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">5. Droits des Utilisateurs</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">5.1 Vos droits en matière de protection des données
+                            </h3>
+                            <p class="text-gray-300 mb-4">Selon votre lieu de résidence, vous pouvez disposer de
+                                certains droits concernant vos données personnelles. Ces droits peuvent inclure :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Droit d'accès : vous pouvez demander une copie des données personnelles que nous
+                                    détenons à votre sujet.</li>
+                                <li>Droit de rectification : vous pouvez demander la correction des données personnelles
+                                    inexactes ou incomplètes.</li>
+                                <li>Droit à l'effacement : vous pouvez demander la suppression de vos données
+                                    personnelles dans certaines circonstances.</li>
+                                <li>Droit à la limitation du traitement : vous pouvez demander la limitation du
+                                    traitement de vos données personnelles dans certaines circonstances.</li>
+                                <li>Droit à la portabilité des données : vous pouvez demander le transfert de vos
+                                    données personnelles à vous-même ou à un tiers dans un format structuré, couramment
+                                    utilisé et lisible par machine.</li>
+                                <li>Droit d'opposition : vous pouvez vous opposer au traitement de vos données
+                                    personnelles dans certaines circonstances.</li>
+                                <li>Droit de retirer votre consentement : lorsque nous traitons vos données personnelles
+                                    sur la base de votre consentement, vous pouvez retirer ce consentement à tout
+                                    moment.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">5.2 Comment exercer vos droits</h3>
+                            <p class="text-gray-300 mb-4">Pour exercer vos droits, vous pouvez :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Utiliser les paramètres et outils disponibles dans l'Application pour accéder,
+                                    modifier ou supprimer certaines informations.</li>
+                                <li>Nous contacter en utilisant les coordonnées fournies à la fin de cette politique.
+                                </li>
+                            </ul>
+                            <p class="text-gray-300 mb-4">Nous répondrons à votre demande dans les délais prévus par la
+                                loi applicable (généralement dans un délai d'un mois pour les demandes en vertu du
+                                RGPD). Dans certains cas, nous pouvons vous demander de vérifier votre identité avant de
+                                traiter votre demande.</p>
+                            <p class="text-gray-300">Veuillez noter que certains de ces droits peuvent être soumis à des
+                                limitations et exceptions en vertu des lois applicables. Si nous ne pouvons pas donner
+                                suite à votre demande, nous vous expliquerons pourquoi.</p>
+                        </div>
+                    </div>
+                    <div id="cookies"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">6. Cookies et Technologies Similaires</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">6.1 Ce que nous utilisons</h3>
+                            <p class="text-gray-300 mb-4">Nous utilisons des cookies et des technologies similaires pour
+                                collecter des informations sur votre activité, votre navigateur et votre appareil. Les
+                                cookies sont de petits fichiers texte stockés sur votre appareil qui nous aident à
+                                fournir et améliorer notre Application. En plus des cookies, nous pouvons utiliser
+                                d'autres technologies similaires, comme :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Pixels : petits graphiques invisibles sur les pages web ou dans les e-mails qui
+                                    collectent des informations sur votre utilisation.</li>
+                                <li>Stockage local : technologies comme le stockage local HTML5 et les caches
+                                    d'application qui permettent de stocker des données sur votre appareil.</li>
+                                <li>Identifiants d'appareil : identifiants uniques associés à votre appareil ou
+                                    application.</li>
+                            </ul>
+                        </div>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">6.2 Types de cookies que nous utilisons</h3>
+                            <p class="text-gray-300 mb-4">Nous utilisons différents types de cookies :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Cookies essentiels : nécessaires au fonctionnement de l'Application, comme ceux
+                                    utilisés pour l'authentification et la sécurité.</li>
+                                <li>Cookies de préférences : permettent à l'Application de se souvenir de vos
+                                    préférences et paramètres.</li>
+                                <li>Cookies analytiques : nous aident à comprendre comment les utilisateurs
+                                    interagissent avec l'Application, ce qui nous permet de l'améliorer.</li>
+                                <li>Cookies de marketing : utilisés pour suivre les utilisateurs à travers les sites web
+                                    et afficher des publicités pertinentes.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">6.3 Contrôle des cookies</h3>
+                            <p class="text-gray-300 mb-4">Vous pouvez contrôler l'utilisation des cookies de plusieurs
+                                façons :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2">
+                                <li>Paramètres de l'Application : vous pouvez ajuster vos préférences en matière de
+                                    cookies dans les paramètres de l'Application.</li>
+                                <li>Paramètres du navigateur : la plupart des navigateurs vous permettent de refuser ou
+                                    d'accepter les cookies, de supprimer les cookies existants, ou d'être averti lorsque
+                                    de nouveaux cookies sont placés.</li>
+                                <li>Outils tiers : vous pouvez utiliser des outils tiers pour gérer vos préférences en
+                                    matière de publicité comportementale en ligne.</li>
+                            </ul>
+                            <p class="text-gray-300">Veuillez noter que si vous choisissez de désactiver certains
+                                cookies, certaines parties de l'Application peuvent ne pas fonctionner correctement.</p>
+                        </div>
+                    </div>
+                    <div id="securite-donnees"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">7. Sécurité des Données</h2>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">7.1 Mesures de sécurité</h3>
+                            <p class="text-gray-300 mb-4">Nous prenons la sécurité de vos données très au sérieux et
+                                mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger
+                                vos données personnelles contre la perte, l'accès non autorisé, la divulgation,
+                                l'altération et la destruction. Ces mesures comprennent :</p>
+                            <ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                                <li>Chiffrement : nous utilisons des technologies de chiffrement standard de l'industrie
+                                    pour protéger les données en transit et au repos.</li>
+                                <li>Contrôles d'accès : nous limitons l'accès à vos informations aux employés,
+                                    contractants et agents qui ont besoin de connaître ces informations pour traiter en
+                                    notre nom, et qui sont soumis à des obligations strictes de confidentialité.</li>
+                                <li>Surveillance et tests : nous surveillons régulièrement nos systèmes pour détecter
+                                    d'éventuelles vulnérabilités et attaques, et nous effectuons des tests de
+                                    pénétration pour identifier les domaines à améliorer.</li>
+                                <li>Sauvegarde et récupération : nous maintenons des procédures de sauvegarde et de
+                                    récupération pour minimiser les risques de perte de données.</li>
+                                <li>Formation : notre personnel est formé aux pratiques de sécurité des données et à la
+                                    protection de la vie privée.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">7.2 Notification de violation</h3>
+                            <p class="text-gray-300 mb-4">En cas de violation de données susceptible de présenter un
+                                risque pour vos droits et libertés, nous vous en informerons, ainsi que les autorités de
+                                protection des données compétentes, conformément aux lois applicables.</p>
+                            <p class="text-gray-300">Bien que nous mettions en œuvre des mesures de sécurité
+                                appropriées, aucun système de sécurité n'est impénétrable. Par conséquent, nous ne
+                                pouvons pas garantir la sécurité absolue de vos informations.</p>
+                        </div>
+                    </div>
+                    <div id="modifications-politique"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">8. Modifications de la Politique</h2>
+                        <p class="text-gray-300 mb-4">Nous pouvons mettre à jour cette Politique de Confidentialité de
+                            temps à autre pour refléter les changements dans nos pratiques ou pour d'autres raisons
+                            opérationnelles, légales ou réglementaires. La version la plus récente sera toujours
+                            disponible dans l'Application.</p>
+                        <p class="text-gray-300 mb-4">Si nous apportons des modifications importantes à cette politique,
+                            nous vous en informerons par le biais d'un avis dans l'Application ou par d'autres moyens,
+                            comme l'envoi d'un e-mail à l'adresse associée à votre compte. Nous vous encourageons à
+                            consulter régulièrement cette politique pour rester informé de la façon dont nous protégeons
+                            vos informations.</p>
+                        <p class="text-gray-300">En continuant à utiliser l'Application après ces modifications, vous
+                            acceptez la Politique de Confidentialité révisée.</p>
+                    </div>
+                    <div id="contact"
+                        class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10">
+                        <h2 class="text-2xl font-bold mb-6">9. Contact</h2>
+                        <p class="text-gray-300 mb-4">Si vous avez des questions, des préoccupations ou des demandes
+                            concernant cette Politique de Confidentialité ou le traitement de vos données personnelles,
+                            veuillez nous contacter :</p>
+                        <div class="text-gray-300">
+                            <p class="mb-2">WeAct4Christ & I20</p>
+                            <p class="mb-2">15 Rue de la Paix</p>
+                            <p class="mb-2">75002 Paris, France</p>
+                            <p class="mb-2">Email : privacy@biblequest.app</p>
+                            <p class="mb-2">Téléphone : +33 1 23 45 67 89</p>
+                            <p>Délégué à la Protection des Données : dpo@biblequest.app</p>
+                        </div>
+                        <div class="mt-6">
+                            <p class="text-gray-300 mb-4">Si vous n'êtes pas satisfait de notre réponse à votre demande
+                                ou si vous estimez que le traitement de vos données personnelles n'est pas conforme aux
+                                lois sur la protection des données, vous pouvez déposer une plainte auprès de l'autorité
+                                de protection des données compétente. En France, il s'agit de la Commission Nationale de
+                                l'Informatique et des Libertés (CNIL).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-black py-16 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <div class="font-['Pacifico'] text-2xl text-white mb-6">BibleQuest</div>
+                    <p class="text-gray-400 mb-6">Une nouvelle façon d'explorer, d'apprendre et de partager votre foi.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill text-white"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+                            <i class="ri-youtube-fill text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#fonctionnalites"
+                                data-readdy="true"
+                                class="text-gray-400 hover:text-white transition-colors">Fonctionnalités</a></li>
+                        <li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#jeux"
+                                data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Jeux</a>
+                        </li>
+                        <li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#temoignages"
+                                data-readdy="true"
+                                class="text-gray-400 hover:text-white transition-colors">Témoignages</a></li>
+                        <li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/c93bb309-70ef-46ce-bf84-86b0d129b80b#equipe"
+                                data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Notre
+                                Équipe</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Centre d'Aide</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contactez-nous</a></li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors font-semibold text-primary">Politique
+                                de Confidentialité</a></li>
+                        <li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030"
+                                data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Conditions
+                                d'Utilisation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Abonnez-vous pour recevoir des mises à jour et des versets inspirants.
+                    </p>
+                    <form class="mb-4">
+                        <div class="flex">
+                            <input type="email" placeholder="Votre email"
+                                class="bg-gray-800 text-white px-4 py-3 !rounded-l-button w-full border-none focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button type="submit"
+                                class="bg-primary text-white px-4 py-3 !rounded-r-button hover:bg-opacity-90 transition-all whitespace-nowrap">S'abonner</button>
+                        </div>
+                    </form>
+                    <div class="flex items-center">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                        <span class="text-gray-400 text-sm ml-2">J'accepte de recevoir des emails promotionnels</span>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">© 2025 BibleQuest. Tous droits réservés.</p>
+                <div class="flex space-x-6">
+                    <div class="flex items-center text-gray-500">
+                        <i class="ri-visa-line ri-lg mr-2"></i>
+                        <i class="ri-mastercard-line ri-lg mr-2"></i>
+                        <i class="ri-paypal-line ri-lg"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script id="mobileMenuScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuButton = document.querySelector('.md\\:hidden');
+            const closeButton = document.querySelector('.mobile-menu button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
+            menuButton.addEventListener('click', function () {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+            closeButton.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                });
+            });
+        });
+    </script>
+    <script id="scrollSpyScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const sections = document.querySelectorAll('.content-section');
+            const tocLinks = document.querySelectorAll('.toc-link');
+            const observerOptions = {
+                root: null,
+                rootMargin: '-100px 0px -70% 0px',
+                threshold: 0
+            };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        tocLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+            tocLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 90,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+    <script id="smoothScrollScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const links = document.querySelectorAll('a[href^="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    if (this.classList.contains('toc-link')) return;
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 90,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

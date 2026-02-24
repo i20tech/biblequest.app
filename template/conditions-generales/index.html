@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditions d'Utilisation - BibleQuest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7E57C2',secondary:'#4A4A4A'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body {
+font-family: 'Inter', sans-serif;
+background-color: #121212;
+color: #FFFFFF;
+scroll-behavior: smooth;
+}
+.table-of-contents {
+position: sticky;
+top: 100px;
+}
+.toc-link.active {
+color: #7E57C2;
+border-left-color: #7E57C2;
+}
+.content-section {
+scroll-margin-top: 100px;
+}
+</style>
+</head>
+<body>
+<header class="fixed top-0 left-0 right-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/10">
+<div class="container mx-auto px-6">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center gap-16">
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030" data-readdy="true" class="font-['Pacifico'] text-2xl text-white">BibleQuest</a>
+<nav class="hidden md:flex items-center gap-8">
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#fonctionnalites" data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Fonctionnalités</a>
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#jeux" data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Jeux</a>
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#temoignages" data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Témoignages</a>
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#equipe" data-readdy="true" class="text-gray-300 hover:text-white transition-colors">Notre Équipe</a>
+<a href="#" class="text-gray-300 hover:text-white transition-colors">Blog</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="md:hidden w-10 h-10 flex items-center justify-center text-white">
+<i class="ri-menu-line ri-lg"></i>
+</button>
+<a href="#" class="hidden md:flex items-center justify-center h-10 border border-white/20 text-white px-6 text-sm font-medium !rounded-button hover:bg-white/10 transition-all whitespace-nowrap">
+<i class="ri-heart-line mr-2"></i>
+Faire un don
+</a>
+<a href="#" class="hidden md:flex items-center justify-center h-10 bg-primary text-white px-6 text-sm font-medium !rounded-button hover:bg-opacity-90 transition-all whitespace-nowrap">Télécharger</a>
+</div>
+</div>
+</div>
+</header>
+<div class="mobile-menu hidden fixed inset-0 bg-black bg-opacity-95 z-40 flex flex-col items-center justify-center">
+<button class="absolute top-6 right-6 text-white w-10 h-10 flex items-center justify-center">
+<i class="ri-close-line ri-lg"></i>
+</button>
+<nav class="flex flex-col space-y-8 text-center">
+<a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030" data-readdy="true" class="text-xl text-gray-300 hover:text-white transition-colors flex items-center justify-center gap-2">
+<i class="ri-arrow-left-line"></i>Retour à l'accueil
+</a>
+<a href="#introduction" class="text-xl text-gray-300 hover:text-white transition-colors">Introduction</a>
+<a href="#utilisation-service" class="text-xl text-gray-300 hover:text-white transition-colors">Utilisation du Service</a>
+<a href="#droits-responsabilites" class="text-xl text-gray-300 hover:text-white transition-colors">Droits et Responsabilités</a>
+<a href="#propriete-intellectuelle" class="text-xl text-gray-300 hover:text-white transition-colors">Propriété Intellectuelle</a>
+<a href="#limitations-responsabilite" class="text-xl text-gray-300 hover:text-white transition-colors">Limitations de Responsabilité</a>
+<a href="#modalites-resiliation" class="text-xl text-gray-300 hover:text-white transition-colors">Modalités de Résiliation</a>
+</nav>
+</div>
+<main class="pt-32 pb-20">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row gap-12">
+<div class="md:w-1/4 hidden md:block">
+<div class="table-of-contents bg-black/30 backdrop-blur-lg p-6 !rounded-xl border border-white/10">
+<h3 class="text-lg font-semibold mb-4">Table des matières</h3>
+<ul class="space-y-3">
+<li>
+<a href="#introduction" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Introduction</a>
+</li>
+<li>
+<a href="#utilisation-service" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Utilisation du Service</a>
+</li>
+<li>
+<a href="#droits-responsabilites" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Droits et Responsabilités</a>
+</li>
+<li>
+<a href="#propriete-intellectuelle" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Propriété Intellectuelle</a>
+</li>
+<li>
+<a href="#limitations-responsabilite" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Limitations de Responsabilité</a>
+</li>
+<li>
+<a href="#modalites-resiliation" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Modalités de Résiliation</a>
+</li>
+<li>
+<a href="#modifications-conditions" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Modifications des Conditions</a>
+</li>
+<li>
+<a href="#loi-applicable" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Loi Applicable</a>
+</li>
+<li>
+<a href="#contact" class="toc-link block text-gray-300 hover:text-white transition-colors pl-3 border-l-2 border-gray-700 py-1">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="md:w-3/4">
+<div class="bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h1 class="text-4xl font-bold mb-6">Conditions d'Utilisation</h1>
+<p class="text-gray-300">Dernière mise à jour : 29 juin 2025</p>
+</div>
+<div id="introduction" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">1. Introduction</h2>
+<p class="text-gray-300 mb-4">Bienvenue dans les Conditions d'Utilisation de BibleQuest (ci-après "l'Application"), une application mobile développée par WeAct4Christ en collaboration avec I20 (ci-après "nous", "notre" ou "nos"). En utilisant notre Application, vous acceptez d'être lié par les présentes Conditions d'Utilisation.</p>
+<p class="text-gray-300 mb-4">BibleQuest est une application spirituelle immersive qui combine réseau social, messagerie sécurisée, étude biblique et jeux interactifs. Notre mission est de rendre l'étude de la Bible plus accessible, interactive et engageante pour les croyants du monde entier.</p>
+<p class="text-gray-300">Nous vous encourageons à lire attentivement ces Conditions d'Utilisation avant d'utiliser l'Application. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser l'Application.</p>
+</div>
+<div id="utilisation-service" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">2. Utilisation du Service</h2>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">2.1 Conditions d'éligibilité</h3>
+<p class="text-gray-300 mb-4">Pour utiliser l'Application, vous devez être âgé d'au moins 13 ans. Si vous avez entre 13 et 18 ans, vous devez avoir l'autorisation d'un parent ou d'un tuteur légal pour utiliser l'Application. En utilisant l'Application, vous confirmez que vous remplissez ces conditions d'éligibilité.</p>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">2.2 Création de compte</h3>
+<p class="text-gray-300 mb-4">Pour accéder à certaines fonctionnalités de l'Application, vous devrez créer un compte. Vous êtes responsable de maintenir la confidentialité de vos informations de connexion et de toutes les activités qui se produisent sous votre compte. Vous acceptez de nous informer immédiatement de toute utilisation non autorisée de votre compte.</p>
+<p class="text-gray-300 mb-4">Lors de la création de votre compte, vous acceptez de fournir des informations exactes, complètes et à jour. Toute information fausse, inexacte ou trompeuse peut entraîner la suspension ou la résiliation de votre compte.</p>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">2.3 Utilisation acceptable</h3>
+<p class="text-gray-300 mb-4">Vous acceptez d'utiliser l'Application uniquement à des fins légales et conformément aux présentes Conditions d'Utilisation. Vous vous engagez notamment à ne pas :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+<li>Utiliser l'Application d'une manière qui pourrait désactiver, surcharger, endommager ou altérer le fonctionnement de l'Application;</li>
+<li>Utiliser des robots, des araignées ou d'autres dispositifs automatiques pour accéder à l'Application;</li>
+<li>Introduire des virus, des chevaux de Troie, des vers, des bombes logiques ou tout autre matériel malveillant ou technologiquement nuisible;</li>
+<li>Tenter d'accéder sans autorisation à des parties de l'Application auxquelles vous n'avez pas accès;</li>
+<li>Utiliser l'Application pour envoyer du contenu offensant, abusif, diffamatoire, pornographique, menaçant ou autrement illégal ou inapproprié;</li>
+<li>Harceler, intimider ou menacer d'autres utilisateurs;</li>
+<li>Promouvoir ou encourager des activités illégales.</li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-3">2.4 Contenu généré par l'utilisateur</h3>
+<p class="text-gray-300 mb-4">L'Application permet aux utilisateurs de publier, de télécharger et de partager du contenu, y compris des textes, des images et des vidéos (ci-après "Contenu Utilisateur"). Vous êtes entièrement responsable de tout Contenu Utilisateur que vous publiez sur l'Application.</p>
+<p class="text-gray-300">En publiant du Contenu Utilisateur, vous garantissez que vous possédez tous les droits nécessaires pour publier ce contenu et que celui-ci ne viole pas les droits de tiers, y compris les droits d'auteur, les marques commerciales, la vie privée ou d'autres droits personnels ou de propriété.</p>
+</div>
+</div>
+<div id="droits-responsabilites" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">3. Droits et Responsabilités</h2>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">3.1 Vos droits</h3>
+<p class="text-gray-300 mb-4">En tant qu'utilisateur de l'Application, vous avez le droit :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+<li>D'accéder et d'utiliser l'Application conformément aux présentes Conditions d'Utilisation;</li>
+<li>De créer, publier et partager du Contenu Utilisateur, sous réserve des restrictions énoncées dans les présentes Conditions;</li>
+<li>De supprimer votre compte et vos données personnelles, conformément à notre Politique de Confidentialité;</li>
+<li>De nous contacter pour toute question ou préoccupation concernant l'Application.</li>
+</ul>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">3.2 Nos droits</h3>
+<p class="text-gray-300 mb-4">Nous nous réservons le droit :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+<li>De modifier, suspendre ou interrompre tout aspect de l'Application à tout moment;</li>
+<li>De restreindre l'accès à certaines fonctionnalités de l'Application;</li>
+<li>De supprimer tout Contenu Utilisateur qui viole les présentes Conditions d'Utilisation ou que nous jugeons, à notre seule discrétion, inapproprié ou illégal;</li>
+<li>De suspendre ou de résilier votre accès à l'Application en cas de violation des présentes Conditions d'Utilisation.</li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-3">3.3 Vos responsabilités</h3>
+<p class="text-gray-300 mb-4">En utilisant l'Application, vous acceptez :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2">
+<li>De respecter toutes les lois et réglementations applicables;</li>
+<li>De respecter les droits des autres utilisateurs;</li>
+<li>De ne pas abuser des fonctionnalités de l'Application;</li>
+<li>De nous informer de tout contenu qui viole les présentes Conditions d'Utilisation;</li>
+<li>De maintenir la confidentialité de vos informations de connexion.</li>
+</ul>
+</div>
+</div>
+<div id="propriete-intellectuelle" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">4. Propriété Intellectuelle</h2>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">4.1 Nos droits de propriété intellectuelle</h3>
+<p class="text-gray-300 mb-4">L'Application, y compris son contenu, ses fonctionnalités et son interface utilisateur, est protégée par des droits d'auteur, des marques commerciales et d'autres lois sur la propriété intellectuelle. Tous les droits, titres et intérêts dans et sur l'Application (à l'exception du Contenu Utilisateur) sont et resteront la propriété exclusive de WeAct4Christ, I20 et de leurs concédants de licence.</p>
+<p class="text-gray-300 mb-4">Vous ne pouvez pas reproduire, distribuer, modifier, créer des œuvres dérivées, afficher publiquement, exécuter publiquement, republier, télécharger, stocker ou transmettre tout matériel de notre Application, sauf si cela est expressément autorisé par les présentes Conditions d'Utilisation.</p>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">4.2 Contenu biblique</h3>
+<p class="text-gray-300 mb-4">L'Application contient des textes bibliques provenant de différentes traductions. Ces textes sont utilisés avec l'autorisation des détenteurs de droits respectifs. Les droits d'auteur de ces textes appartiennent à leurs propriétaires respectifs, et leur utilisation dans l'Application ne constitue pas un transfert de ces droits.</p>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-3">4.3 Licence pour le Contenu Utilisateur</h3>
+<p class="text-gray-300 mb-4">En publiant du Contenu Utilisateur sur l'Application, vous nous accordez une licence mondiale, non exclusive, libre de redevances, transférable et pouvant faire l'objet d'une sous-licence pour utiliser, reproduire, distribuer, préparer des œuvres dérivées, afficher et exécuter ce Contenu Utilisateur dans le cadre de l'exploitation de l'Application et de notre activité.</p>
+<p class="text-gray-300">Cette licence prend fin lorsque vous supprimez votre Contenu Utilisateur ou votre compte, sauf si votre contenu a été partagé avec d'autres utilisateurs qui ne l'ont pas supprimé.</p>
+</div>
+</div>
+<div id="limitations-responsabilite" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">5. Limitations de Responsabilité</h2>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">5.1 Exclusion de garanties</h3>
+<p class="text-gray-300 mb-4">L'Application est fournie "telle quelle" et "selon disponibilité", sans garantie d'aucune sorte, expresse ou implicite. Dans toute la mesure permise par la loi applicable, nous déclinons toute garantie, expresse ou implicite, y compris, mais sans s'y limiter, les garanties implicites de qualité marchande, d'adéquation à un usage particulier, de non-contrefaçon et toute garantie découlant du cours des affaires ou de l'usage commercial.</p>
+<p class="text-gray-300 mb-4">Nous ne garantissons pas que l'Application sera ininterrompue, sécurisée ou exempte d'erreurs, que les défauts seront corrigés, ou que l'Application ou le serveur qui la rend disponible sont exempts de virus ou d'autres éléments nuisibles.</p>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">5.2 Limitation de responsabilité</h3>
+<p class="text-gray-300 mb-4">Dans toute la mesure permise par la loi applicable, en aucun cas nous ne serons responsables des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, ou de toute perte de profits ou de revenus, que ce soit directement ou indirectement, ou de toute perte de données, d'utilisation, de fonds de commerce ou d'autres pertes intangibles, résultant de :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+<li>Votre utilisation ou votre incapacité à utiliser l'Application;</li>
+<li>Tout comportement ou contenu d'un tiers sur l'Application, y compris sans limitation tout contenu diffamatoire, offensant ou illégal;</li>
+<li>Tout accès non autorisé à nos serveurs et/ou à toute information personnelle qui y est stockée;</li>
+<li>Toute interruption ou cessation de transmission vers ou depuis l'Application;</li>
+<li>Tout virus, cheval de Troie ou autre matériel nuisible qui pourrait être transmis par le biais de l'Application ou par tout tiers.</li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-3">5.3 Indemnisation</h3>
+<p class="text-gray-300">Vous acceptez de nous défendre, de nous indemniser et de nous tenir indemnes de toute réclamation, responsabilité, dommage, perte et dépense, y compris, sans limitation, les frais juridiques et comptables raisonnables, découlant de ou liés de quelque manière que ce soit à votre accès à ou à votre utilisation de l'Application, à votre violation des présentes Conditions d'Utilisation, ou à votre violation de tout droit d'un tiers.</p>
+</div>
+</div>
+<div id="modalites-resiliation" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">6. Modalités de Résiliation</h2>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">6.1 Résiliation par l'utilisateur</h3>
+<p class="text-gray-300 mb-4">Vous pouvez résilier votre compte à tout moment en suivant les instructions dans les paramètres de l'Application ou en nous contactant directement. Après la résiliation, votre compte sera désactivé et vous n'aurez plus accès à votre profil ou à tout contenu associé à votre compte.</p>
+</div>
+<div class="mb-6">
+<h3 class="text-xl font-semibold mb-3">6.2 Résiliation par nous</h3>
+<p class="text-gray-300 mb-4">Nous nous réservons le droit, à notre seule discrétion, de restreindre, suspendre ou résilier votre compte et votre accès à tout ou partie de l'Application, à tout moment et pour quelque raison que ce soit, sans préavis ni responsabilité.</p>
+<p class="text-gray-300 mb-4">Les motifs de résiliation peuvent inclure, sans s'y limiter :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+<li>Violation des présentes Conditions d'Utilisation;</li>
+<li>Comportement abusif envers d'autres utilisateurs;</li>
+<li>Utilisation frauduleuse ou illégale de l'Application;</li>
+<li>Demandes des autorités légales;</li>
+<li>Problèmes techniques ou de sécurité imprévus.</li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-3">6.3 Effets de la résiliation</h3>
+<p class="text-gray-300 mb-4">Après la résiliation de votre compte, pour quelque raison que ce soit :</p>
+<ul class="list-disc pl-6 text-gray-300 space-y-2">
+<li>Vous n'aurez plus accès à votre profil, à vos messages ou à tout autre contenu associé à votre compte;</li>
+<li>Nous pouvons supprimer ou conserver, à notre seule discrétion, tout contenu ou information que vous avez soumis;</li>
+<li>Certaines sections des présentes Conditions d'Utilisation survivront à la résiliation, y compris, sans limitation, les dispositions relatives à la propriété intellectuelle, aux limitations de responsabilité et à l'indemnisation.</li>
+</ul>
+</div>
+</div>
+<div id="modifications-conditions" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">7. Modifications des Conditions</h2>
+<p class="text-gray-300 mb-4">Nous nous réservons le droit, à notre seule discrétion, de modifier ou de remplacer ces Conditions d'Utilisation à tout moment. Si une révision est importante, nous fournirons un préavis d'au moins 30 jours avant que les nouvelles conditions n'entrent en vigueur. Ce qui constitue un changement important sera déterminé à notre seule discrétion.</p>
+<p class="text-gray-300 mb-4">En continuant à accéder ou à utiliser notre Application après l'entrée en vigueur de ces révisions, vous acceptez d'être lié par les conditions révisées. Si vous n'acceptez pas les nouvelles conditions, veuillez cesser d'utiliser l'Application.</p>
+</div>
+<div id="loi-applicable" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10 mb-8">
+<h2 class="text-2xl font-bold mb-6">8. Loi Applicable</h2>
+<p class="text-gray-300 mb-4">Les présentes Conditions d'Utilisation sont régies et interprétées conformément aux lois françaises, sans égard aux principes de conflit de lois.</p>
+<p class="text-gray-300 mb-4">Tout litige découlant de ou lié à ces Conditions d'Utilisation ou à votre utilisation de l'Application sera soumis à la compétence exclusive des tribunaux de Paris, France, et vous consentez irrévocablement à la juridiction de ces tribunaux.</p>
+</div>
+<div id="contact" class="content-section bg-black/30 backdrop-blur-lg p-8 !rounded-2xl border border-white/10">
+<h2 class="text-2xl font-bold mb-6">9. Contact</h2>
+<p class="text-gray-300 mb-4">Si vous avez des questions concernant ces Conditions d'Utilisation, veuillez nous contacter à :</p>
+<div class="text-gray-300">
+<p class="mb-2">WeAct4Christ & I20</p>
+<p class="mb-2">15 Rue de la Paix</p>
+<p class="mb-2">75002 Paris, France</p>
+<p class="mb-2">Email : contact@biblequest.app</p>
+<p>Téléphone : +33 1 23 45 67 89</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-black py-16 border-t border-gray-800">
+<div class="container mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div>
+<div class="font-['Pacifico'] text-2xl text-white mb-6">BibleQuest</div>
+<p class="text-gray-400 mb-6">Une nouvelle façon d'explorer, d'apprendre et de partager votre foi.</p>
+<div class="flex space-x-4">
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+<i class="ri-facebook-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+<i class="ri-twitter-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+<i class="ri-instagram-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 !rounded-full hover:bg-primary transition-colors">
+<i class="ri-youtube-fill text-white"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Liens Rapides</h4>
+<ul class="space-y-3">
+<li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#fonctionnalites" data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Fonctionnalités</a></li>
+<li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#jeux" data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Jeux</a></li>
+<li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#temoignages" data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Témoignages</a></li>
+<li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/9dd51f07-6e58-486d-ae9f-8cab8affb030#equipe" data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Notre Équipe</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Support</h4>
+<ul class="space-y-3">
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Centre d'Aide</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contactez-nous</a></li>
+<li><a href="https://readdy.ai/home/7106c985-9a7e-4d3f-90a1-adb7e736d81e/ec11b30e-3317-442c-b0f8-c280aeb8ae41" data-readdy="true" class="text-gray-400 hover:text-white transition-colors">Politique de Confidentialité</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition-colors font-semibold text-primary">Conditions d'Utilisation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+<p class="text-gray-400 mb-4">Abonnez-vous pour recevoir des mises à jour et des versets inspirants.</p>
+<form class="mb-4">
+<div class="flex">
+<input type="email" placeholder="Votre email" class="bg-gray-800 text-white px-4 py-3 !rounded-l-button w-full border-none focus:outline-none focus:ring-2 focus:ring-primary">
+<button type="submit" class="bg-primary text-white px-4 py-3 !rounded-r-button hover:bg-opacity-90 transition-all whitespace-nowrap">S'abonner</button>
+</div>
+</form>
+<div class="flex items-center">
+<label class="custom-checkbox">
+<input type="checkbox">
+<span class="checkmark"></span>
+</label>
+<span class="text-gray-400 text-sm ml-2">J'accepte de recevoir des emails promotionnels</span>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-500 text-sm mb-4 md:mb-0">© 2025 BibleQuest. Tous droits réservés.</p>
+<div class="flex space-x-6">
+<div class="flex items-center text-gray-500">
+<i class="ri-visa-line ri-lg mr-2"></i>
+<i class="ri-mastercard-line ri-lg mr-2"></i>
+<i class="ri-paypal-line ri-lg"></i>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script id="mobileMenuScript">
+document.addEventListener('DOMContentLoaded', function() {
+const menuButton = document.querySelector('.md\\:hidden');
+const closeButton = document.querySelector('.mobile-menu button');
+const mobileMenu = document.querySelector('.mobile-menu');
+const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
+menuButton.addEventListener('click', function() {
+mobileMenu.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+});
+closeButton.addEventListener('click', function() {
+mobileMenu.classList.add('hidden');
+document.body.style.overflow = 'auto';
+});
+mobileMenuLinks.forEach(link => {
+link.addEventListener('click', function() {
+mobileMenu.classList.add('hidden');
+document.body.style.overflow = 'auto';
+});
+});
+});
+</script>
+<script id="scrollSpyScript">
+document.addEventListener('DOMContentLoaded', function() {
+const sections = document.querySelectorAll('.content-section');
+const tocLinks = document.querySelectorAll('.toc-link');
+const observerOptions = {
+root: null,
+rootMargin: '-100px 0px -70% 0px',
+threshold: 0
+};
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+const id = entry.target.getAttribute('id');
+tocLinks.forEach(link => {
+link.classList.remove('active');
+if (link.getAttribute('href') === `#${id}`) {
+link.classList.add('active');
+}
+});
+}
+});
+}, observerOptions);
+sections.forEach(section => {
+observer.observe(section);
+});
+tocLinks.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+window.scrollTo({
+top: targetElement.offsetTop - 90,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="smoothScrollScript">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+if (this.classList.contains('toc-link')) return;
+e.preventDefault();
+const targetId = this.getAttribute('href');
+if (targetId === '#') return;
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+window.scrollTo({
+top: targetElement.offsetTop - 90,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+</body>
+</html>
